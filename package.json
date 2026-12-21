@@ -1,0 +1,33 @@
+{
+  "name": "hermina-web-regression",
+  "private": true,
+  "type": "module",
+  "description": "Hermina Web (next.herminahospitals.com) regression + smoke tests (Cucumber + Playwright + Allure) against staging. Run with npm run bdd:all",
+  "devDependencies": {
+    "@cucumber/cucumber": "13.3.0",
+    "@playwright/test": "1.64.1",
+    "@types/node": "24.10.0",
+    "allure": "3.33.0",
+    "allure-cucumberjs": "3.14.0",
+    "playwright": "1.64.1",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "bdd:auth": "tsx tools/bdd-auth.ts",
+    "bdd": "npm run bdd:auth && NODE_OPTIONS='--import tsx' cucumber-js",
+    "bdd:smoke": "REPORT_KIND=smoke node tools/run-bdd-phases.mjs --smoke",
+    "bdd:p1": "REPORT_KIND=smoke node tools/run-bdd-phases.mjs --p1",
+    "bdd:all": "REPORT_KIND=regression node tools/run-bdd-phases.mjs",
+    "bdd:sign-in": "npm run bdd:auth && NODE_OPTIONS='--import tsx' cucumber-js --profile signin",
+    "bdd:dry": "NODE_OPTIONS='--import tsx' cucumber-js --dry-run --format progress",
+    "typecheck": "tsc --noEmit",
+    "bdd:check": "npm run typecheck && npm run bdd:dry",
+    "bdd:report": "OPEN_REPORT=1 node tools/generate-allure-report.mjs",
+    "bdd:report:clear": "rm -rf reports/hermina-web-smoke reports/hermina-web-regression reports/allure-results reports/allure-report reports/cucumber reports/traces reports/.last-run-kind",
+    "bdd:fresh": "REPORT_KIND=regression node tools/run-bdd-cycle.mjs",
+    "bdd:trace": "playwright show-trace",
+    "bdd:data-check": "tsx tools/data-check.ts",
+    "bdd:accounts": "tsx tools/create-auto-accounts.ts"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "_comment": "Values the Hermina Web regression reads (data.*). Accounts and passwords live only in .env. Records here are QA fixtures on staging (catalog: ~/.claude/qa-testdata/hermina-web.md). Personal data is fictitious.",
+  "accounts": {
+    "patient": "patient"
+  },
+  "patient": {
+    "_comment": "Account qa+auto-patient@. Its owner profile (id 145386) was renamed by the QA lead on 15 Dec 2026 to «Lanz Auto», which is also the name the dashboard header shows after sign-in (displayName = profileName). firstName/lastName are only what `npm run bdd:accounts` registers if it has to rebuild the account. Never deleted.",
+    "displayName": "Lanz Auto",
+    "firstName": "QA-AUTO",
+    "lastName": "Pasien",
+    "profileName": "Lanz Auto"
+  },
+  "secondProfile": {
+    "_comment": "Reserved second profile on qa+auto-patient@ (id 145387), renamed by the QA lead on 15 Dec 2026 from «Dewi Lestari» to «Neil Auto». Used by REG-JT-02/03/04 (booking patient), REG-PP-01/02, REG-PL-02. PP-02 reads its NIK and phone from the profile API (set by the QA lead, not stored here); nik/whatsapp below are only what `npm run bdd:accounts` uses if it has to rebuild the profile. Do not use in manual QA.",
+    "firstName": "Neil",
+    "lastName": "Auto",
+    "fullName": "Neil Auto",
+    "nik": "3175014507920004",
+    "birthDate": "05/07/1992",
+    "gender": "Perempuan",
+    "email": "qa+auto-neil@hubstudio.id",
+    "whatsapp": "81298765432"
+  },
+  "insurance": {
+    "_comment": "Reserved insurance on «Neil Auto» (was «Dewi Lestari», bdd:accounts), read by REG-PP-02. Fictitious member number.",
+    "provider": "BCA Life",
+    "memberNo": "BCAL-00920417",
+    "memberName": "Dewi Lestari"
+  },
+  "newInsurance": {
+    "_comment": "REG-PP-04 adds this to a throwaway profile each run; the profile (and its insurance) is deleted after.",
+    "provider": "Allianz Life Indonesia",
+    "memberNo": "ALZ-55120938",
+    "memberName": "Rina Kusumawati"
+  },
+  "doctor": {
+    "_comment": "QA doctor for search, profile, favorite and booking (HW-014/020/023/027-035). Staging, Hermina Kemayoran, Padma clinic. Never «dr Budi (Don't Use)».",
+    "name": "dr. Asrul Muhadi, Sp.B",
+    "searchKeyword": "Asrul",
+    "slug": "dr-asrul-muhadi-sp-b-58d4738f-feaa-4250-be2d-f26756a219f4",
+    "speciality": "Bedah",
+    "hospital": "Hermina Kemayoran",
+    "clinic": "Klinik Bedah Umum Padma",
+    "bookingDaysAhead": 3,
+    "bookingPaymentMethod": "Pribadi",
+    "cancelReason": "Jadwal bentrok dengan pekerjaan"
+  },
+  "home": {
+    "heroHeading": "Memberikan Upaya Terbaik",
+    "heroButtons": [
+      "Cari Dokter",
+      "Fasilitas Unggulan",
+      "IGD 24Jam"
+    ],
+    "doctorSection": "Dokter-Dokter Rumah Sakit Hermina",
+    "allDoctorsButton": "Lihat Semua Dokter",
+    "footerCompany": "PT Medika Loka Manajemen",
+    "callCenter": "Call Center (1500 488)",
+    "storeLinks": [
+      "google-play-image",
+      "app-store-image"
+    ]
+  },
+  "menu": {
+    "_comment": "HW-003: hamburger groups and their items, as the TC lists them.",
+    "Perusahaan": [
+      "Tentang Hermina",
+      "Hubungan Investor",
+      "Manajemen Kami",
+      "Lembaga Pelatihan & Pendidikan",
+      "Karir"
+    ],
+    "Layanan": [
+      "Dokter Hermina",
+      "Rumah Sakit Kami",
+      "Spesialis",
+      "Sub Spesialis",
+      "Fasilitas Unggulan",
+      "Pesan Layanan",
+      "Tanya Dokter Hermina"
+    ],
+    "Konten Kesehatan": [
+      "Artikel",
+      "Video",
+      "Penyakit A-Z",
+      "Obat A-Z",
+      "Tindakan A-Z",
+      "Alat Kesehatan"
+    ],
+    "Informasi": [
+      "Berita & Acara",
+      "Penawaran Khusus",
+      "Pertanyaan Umum",
+      "Nomor Hubung",
+      "Suara Pelanggan",
+      "Mitra Penjamin"
+    ]
+  },
+  "language": {
+    "path": "/branch",
+    "englishHeading": "Hermina Hospital Branches",
+    "indonesianHeading": "Daftar Cabang RS Hermina"
+  },
+  "headerSearch": {
+    "suggestKeyword": "jantung",
+    "suggestGroups": [
+      "Spesialis & Subspesialis",
+      "Artikel",
+      "Berita"
+    ],
+    "suggestSpeciality": "Jantung (Kardiologi)",
+    "resultsKeyword": "Asrul",
+    "resultsTabs": [
+      "Semua",
+      "Dokter",
+      "Berita & Acara"
+    ]
+  },
+  "footer": {
+    "buttons": [
+      "Cari Dokter",
+      "Jelajahi Karir",
+      "Hubungan Investor",
+      "Suara Pelanggan",
+      "Whistleblower (Laporkan Pelanggaran)"
+    ],
+    "socialLinks": [
+      "Facebook RS Hermina",
+      "TikTok Hermina Hospitals",
+      "YouTube Hermina Hospitals",
+      "Instagram Hermina Hospitals"
+    ],
+    "emergency": "Kontak Gawat Darurat (IGD) 24 Jam"
+  },
+  "doctorFilter": {
+    "branch": "Hermina Kemayoran",
+    "speciality": "Anak (Pediatri)"
+  },
+  "branch": {
+    "name": "Hermina Kemayoran",
+    "slug": "hermina-kemayoran",
+    "title": "RS Hermina Kemayoran",
+    "services": [
+      "Heart Center",
+      "Stroke Center & DSA",
+      "Trauma Center"
+    ],
+    "allServicesSample": [
+      "Mother & Child Center",
+      "Medical Tourism",
+      "Gigi Spesialistik",
+      "Klinik Tumbuh Kembang (KTK)",
+      "Perina, NICU, PICU"
+    ]
+  },
+  "speciality": {
+    "name": "Anak (Pediatri)",
+    "slug": "anak-pediatri",
+    "_comment": "REG-RS-05: a specialty with doctors on staging (27 on 21 Dec 2026; QA lead chose Anak). Read-only."
+  },
+  "featuredServices": {
+    "total": 23,
+    "field": "Ortopedi & Olahraga",
+    "detail": "Trauma Center",
+    "detailSlug": "trauma-center",
+    "_comment": " Detail case uses «Trauma Center»: on staging it is one of the few services with a related doctor (Alergi Imunologi Center has none, 15 Dec 2026)."
+  },
+  "articles": {
+    "searchKeyword": "stroke",
+    "category": "tips"
+  },
+  "diseases": {
+    "letter": "A",
+    "disease": "Alergi"
+  },
+  "news": {
+    "scope": "Perusahaan",
+    "searchKeyword": "Padma"
+  },
+  "contacts": {
+    "searchKeyword": "Bekasi",
+    "hospital": "Hermina Bekasi"
+  },
+  "careers": {
+    "categoryChip": "Administrasi",
+    "searchKeyword": "Staf"
+  },
+  "feedback": {
+    "_comment": "HW-069 sends this each run (no delete on staging; cost approved 15 Dec 2026). Fictitious visitor.",
+    "name": "Rukia Kuchiki",
+    "patientType": "Non JKN",
+    "hospital": "Hermina Kemayoran",
+    "services": [
+      "Pendaftaran",
+      "Kasir"
+    ],
+    "story": "Antrean pendaftaran cepat dan petugas kasir ramah."
+  },
+  "feedbackRequiredErrors": [
+    "Pilih rumah sakit yang dikunjungi",
+    "Pilih bagian layanan",
+    "Tuliskan pesan Anda"
+  ],
+  "tanyaDokter": {
+    "_comment": "HW-073 sends this question each run as the patient (no delete; cost approved 15 Dec 2026).",
+    "question": "Anak saya demam 3 hari, kapan perlu dibawa ke IGD?"
+  },
+  "partner": {
+    "searchKeyword": "Amcor",
+    "name": "Amcor Flexibles Indonesia",
+    "verifyPartner": "Anak Perusahaan 1",
+    "verifyPartnerSlug": "anak-perusahaan-1",
+    "package": "Paket MCU Anak Perusahaan 1 C",
+    "packageSlug": "paket-mcu-anak-perusahaan-1-c",
+    "unregisteredEmployeeId": "EMP20231187"
+  },
+  "run": {
+    "category": "Umum (Individu)"
+  },
+  "register": {
+    "_comment": "HW-087: a new account per run qa+auto-reg-<timestamp>@ (deleted after with «Hapus Akun»).",
+    "firstName": "Renji",
+    "lastName": "Abarai",
+    "emailPrefix": "qa+auto-reg-",
+    "emailDomain": "hubstudio.id",
+    "fields": [
+      "Nama Depan",
+      "Nama Belakang",
+      "Email",
+      "Password",
+      "Konfirmasi Password"
+    ],
+    "deleteReason": "QA regression REG-AUTH-03: akun uji otomatis"
+  },
+  "wrongPasswordMessage": "Email atau kata sandi tidak sesuai. Silakan coba lagi atau lakukan reset kata sandi.",
+  "newProfile": {
+    "_comment": "REG-PP-03 adds this fictitious profile each run and deletes it after (@delete-created-profiles).",
+    "firstName": "Siti",
+    "lastName": "Rahmawati",
+    "fullName": "Siti Rahmawati",
+    "nik": "3175015203920007",
+    "birthDate": "12/03/1992",
+    "gender": "Perempuan",
+    "email": "qa+auto-siti@hubstudio.id",
+    "whatsapp": "81234567890"
+  },
+  "insuranceProfile": {
+    "_comment": "REG-PP-04 adds this fictitious profile (own name/NIK, so it never races REG-PP-03 in parallel), adds data.newInsurance to it, and deletes it after.",
+    "firstName": "Rina",
+    "lastName": "Kusumawati",
+    "fullName": "Rina Kusumawati",
+    "nik": "3175016809900003",
+    "birthDate": "28/09/1990",
+    "gender": "Perempuan",
+    "email": "qa+auto-rina@hubstudio.id",
+    "whatsapp": "81311223344"
+  },
+  "notFound": {
+    "branchPath": "/branch/does-not-exist",
+    "doctorPath": "/doctors/xyz-tidak-ada"
+  }
+}
